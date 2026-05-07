@@ -1,0 +1,10 @@
+{
+  "work_duration": 1500,
+  "short_break": 300,
+  "long_break": 900,
+  "long_break_interval": 4,
+  "auto_start_break": false,
+  "auto_start_pomodoro": false,
+  "sound_enabled": true,
+  "always_on_top": false
+}
